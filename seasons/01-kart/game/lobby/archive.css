@@ -1,0 +1,76 @@
+.public-lobby #heatList {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 2px 2px 12px;
+}
+
+.public-lobby #heatList .librow,
+.public-lobby #heatList .empty {
+  border: 1px solid #35465c;
+  border-radius: 14px;
+  background: #17273b;
+  color: #fff8e8;
+}
+
+.public-lobby #heatList .librow {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(170px, 1fr) auto;
+  grid-template-areas: "track result play" "date result play" "details details details";
+  align-items: center;
+  column-gap: 24px;
+  row-gap: 4px;
+  padding: 16px 20px 10px;
+}
+
+.public-lobby .librow > strong { grid-area: track; font-size: 19px; }
+.public-lobby .librow > time { grid-area: date; color: #b5c4d4; }
+.public-lobby .librow .archive-result { grid-area: result; display: grid; }
+.public-lobby .archive-result b { font-size: 15px; }
+.public-lobby .archive-result > span { color: #c4d3e0; font-size: 13px; font-variant-numeric: tabular-nums; }
+.public-lobby .librow > .outline { grid-area: play; }
+
+.public-lobby .archive-details {
+  grid-area: details;
+  color: #aebfd1;
+  font-size: 13px;
+}
+.public-lobby .archive-details summary {
+  cursor: pointer;
+  width: fit-content;
+  padding: 6px 8px 6px 0;
+}
+.public-lobby .archive-details summary:focus-visible {
+  outline: 2px solid #ffcd54;
+  outline-offset: 2px;
+}
+.public-lobby .archive-details small { display: block; margin: 0 0 5px; font-size: inherit; }
+.public-lobby #heatList .empty { padding: clamp(30px, 7vh, 70px) 20px; }
+.public-lobby #heatList .empty p { margin-bottom: 20px; }
+.public-lobby #heatList .outline {
+  min-height: 44px;
+  border: 1px solid #647b90;
+  border-radius: 8px;
+  padding: 8px 16px;
+  background: #20354a;
+  color: #fff8e8;
+  font-weight: 700;
+}
+.public-lobby #heatList .empty .outline {
+  background: #ffcd54;
+  border-color: #ffcd54;
+  color: #152134;
+}
+.public-lobby #heatList .outline:hover { filter: brightness(1.1); }
+
+@media (max-width: 620px) {
+  .public-lobby #heatList .librow {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "track play" "date play" "result details";
+    gap: 4px 10px;
+    padding: 13px;
+  }
+  .public-lobby .archive-details { justify-self: end; }
+  .public-lobby .archive-details[open] { grid-column: 1 / -1; grid-row: 4; justify-self: stretch; }
+  .public-lobby .archive-details summary { padding-block: 10px; }
+}

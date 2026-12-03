@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "teamId": "gpt",
+  "number": 38,
+  "wheelPaint": "#FFBE59",
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "065ca4ca8af999dd9e532a9a279ac0d289b32643ba06cd3449c681d623bc62b9"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "fac5b73e09a1cac47659376f65bb17955f5df332f2ef217a3f0f6f1c078d6a2b"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "e008714ef917449575da9e9f995c1d4d9e4de691f24506ffd7e4b152c61c0a90"
+  }
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101d30"><title>绿谷赛车场 · AI 教练卡丁车赛</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="./lobby/fullscreen.css"><link rel="stylesheet" href="./lobby/lobby.css"><link rel="stylesheet" href="./lobby/archive.css">
+</head>
+<body class="public-lobby">
+<header class="mast"><div class="paddock-width mast-row">
+  <button class="wordmark" id="brand" aria-label="AI 教练卡丁车赛，返回挑战大厅"><i class="mark" aria-hidden="true"></i><span>AI 教练卡丁车赛<small>GREEN VALLEY CIRCUIT</small></span></button>
+  <nav aria-label="主导航"><button id="pitTab" class="current">挑战大厅</button><button id="archiveTab">比赛记录</button></nav>
+  <button class="guide-button" data-open="guide"><i data-icon="book"></i><span>驾驶指南</span></button>
+  <button type="button" class="fullscreen-toggle" data-fullscreen-toggle hidden>全屏</button>
+</div></header>
+<main class="paddock-width" id="home">
+  <div class="lobby-heading"><div><h1>挑战大厅</h1></div><span class="session-type">绿谷赛车场 <i></i> 单人挑战</span></div>
+  <div class="lobby-grid">
+    <section class="circuit-panel" aria-label="本场赛道">
+      <div class="poster">
+        <div class="poster-label"><i class="checker" aria-hidden="true"></i> 本场赛道</div>
+        <div class="poster-title"><span id="featureCode"></span><h2 id="featureName"></h2></div>
+      </div>
+      <div class="race-actions">
+        <button class="race-start" id="challenge"><i class="checker" aria-hidden="true"></i>开始挑战<i class="action-arrow" aria-hidden="true"></i></button>
+        <button class="watch-race" id="spectate"><i class="play-icon" aria-hidden="true"></i>观摩陪练对跑</button>
+      </div>
+      <div class="circuit-details"><div class="track-print"><canvas id="courseMap" aria-hidden="true"></canvas></div><div class="dist"><small>单圈长度</small><b id="metricLength"></b></div><div class="laps"><small>比赛圈数</small><b>3 <em>LAPS</em></b></div><button class="edit-track" data-open="courses"><i data-icon="route"></i>更换赛道</button></div>
+    </section>
+    <aside class="side-column" aria-label="赛前调整">
+    <section class="setup-panel"><div class="panel-heading"><h2>选择陪练</h2></div>
+      <fieldset class="opponents"><legend class="sr-only">陪练难度</legend>
+        <label class="level club"><input type="radio" name="opponent" value="weak" checked><i class="bars" aria-hidden="true"><b></b><b></b><b></b></i><span><strong>初级陪练</strong><small>熟悉赛道与控车</small></span><i class="choice-dot"></i></label>
+        <label class="level sport"><input type="radio" name="opponent" value="mid"><i class="bars" aria-hidden="true"><b></b><b></b><b></b></i><span><strong>中级陪练</strong><small>咬住对手，练习走线</small></span><i class="choice-dot"></i></label>
+        <label class="level pro"><input type="radio" name="opponent" value="strong"><i class="bars" aria-hidden="true"><b></b><b></b><b></b></i><span><strong>高级陪练</strong><small>练习超车与出弯提速</small></span><i class="choice-dot"></i></label>
+      </fieldset><input id="sparringLevel" type="hidden" value="weak">
+      <div class="player-kit">
+        <div class="kit-heading"><h2 id="kitTitle">我的赛车</h2><small id="setupSummary" aria-live="polite"></small><button type="button" id="editKit" aria-haspopup="dialog" aria-controls="kitDialog" hidden>编辑配车</button></div>
+        <div class="kit-mode" role="radiogroup" aria-labelledby="kitTitle">
+          <label><input type="radio" name="kitMode" value="default" checked><span>默认配置</span></label>
+          <label><input type="radio" name="kitMode" value="custom"><span>自选配车</span></label>
+        </div>
+        <fieldset class="kit-fields" id="kitFields" hidden><legend class="sr-only">自选赛车配置</legend>
+          <label>齿比<select id="humanGear"><option value="long">长齿</option><option value="short">短齿</option></select></label>
+          <label>配件一<select id="humanPart1"></select></label>
+          <label>配件二<select id="humanPart2"></select></label>
+        <div id="boostSetup" class="boost-setup" role="group" aria-label="漂移套件小喷时长" hidden>
+          <label>一档小喷<select id="boostTier1"></select></label>
+          <label>二档小喷<select id="boostTier2"></select></label>
+          <label>三档小喷<select id="boostTier3"></select></label>
+        </div>
+          <div class="kit-cost"><span>底盘 60 点 · 每件 20 点</span><b id="kitBudget"></b></div>
+          <small id="kitHint"></small>
+        </fieldset>
+      </div>
+    </section>
+  <div class="utility-row"><button data-open="garageSetup" class="kit-button"><i data-icon="sliders"></i><span><b>比赛设置</b><small>车队外观 · 助推规则 · 路况种子</small></span><i class="chev"></i></button>
+    <button data-open="guide" class="keys-button"><i data-icon="wheel"></i><span><b>驾驶操作</b><small class="key-help"><kbd>WASD</kbd> 或 <kbd>↑↓←→</kbd></small><small class="touch-help">左手转向 · 右手漂移</small></span><i class="chev"></i></button>
+  </div>
+    </aside>
+  </div>
+  <div id="garage" hidden><div id="scene" class="scene"><div id="labels" class="labels"><span></span><span></span></div></div></div>
+</main>
+<section id="library" class="paddock-width" hidden><div class="lobby-heading"><div><h1>比赛记录</h1></div></div><p>保存在此浏览器的最近十场完赛回放</p><div id="heatList"></div></section>
+<footer class="paddock-width lobby-footer"><span>AI 教练卡丁车赛</span><span>V6.7</span></footer>
+
+<dialog id="courses" aria-labelledby="courseTitle"><div class="dialog-head"><h2 id="courseTitle">选择赛道</h2><button class="close-dialog" aria-label="关闭">×</button></div><p id="featureDesc"></p><div id="trackCards" class="cards"></div></dialog>
+<dialog id="kitDialog" aria-labelledby="editKitTitle"><div class="dialog-head"><h2 id="editKitTitle">自选配车</h2><button class="close-dialog" aria-label="关闭">×</button></div>
+  <button class="dialog-done close-dialog">完成配车</button>
+</dialog>
+<dialog id="garageSetup" aria-labelledby="garageTitle"><div class="dialog-head"><h2 id="garageTitle">比赛设置</h2><button class="close-dialog" aria-label="关闭">×</button></div>
+  <fieldset class="config team-skins"><legend>车队外观</legend><label>挑战方<select id="challengerSkin"></select></label><label>陪练方<select id="opponentSkin"></select></label></fieldset>
+  <fieldset class="config rules"><legend>助推规则</legend><label><input type="checkbox" id="ruleSlipstream" checked> 尾流超车</label><label><input type="checkbox" id="ruleMiniTurbo" checked> 出弯小喷</label></fieldset>
+  <label class="seed">路况种子<input id="raceSeed" inputmode="numeric" placeholder="随机" aria-describedby="seedHelp"></label><small id="seedHelp">留空每场随机，填 0 可反复练习标准路况。</small>
+  <button class="dialog-done close-dialog">完成设置</button>
+</dialog>
+<dialog id="guide" aria-labelledby="guideTitle"><div class="dialog-head"><h2 id="guideTitle">驾驶指南</h2><button class="close-dialog" aria-label="关闭">×</button></div><div class="guide-sections">
+ <section><h3>键盘驾驶</h3><p><kbd>W</kbd> 或 <kbd>↑</kbd> 给油，<kbd>S</kbd> 或 <kbd>↓</kbd> 刹车，<kbd>A</kbd> 或 <kbd>←</kbd> 左转，<kbd>D</kbd> 或 <kbd>→</kbd> 右转。停稳后长按刹车可倒车。按住空格转向可微调。</p></section>
+ <section><h3>触屏驾驶</h3><p>左手滑杆转向，右手刹车或漂移。默认自动给油，可在比赛底栏切换。</p></section>
+ <section><h3>漂移与小喷</h3><p>约 29 km/h 以上向弯内转向，按住 <kbd>Shift</kbd> 或漂移键起漂。高速打大舵时，按住油门也会收速约 1.32 秒。沿弯侧滑蓄到一档后，松漂并保持油门，在约 0.60 秒内把侧滑角收至约 10° 以内即可出喷。</p></section>
+ <section><h3>碰墙</h3><p>高速斜撞护墙会额外损失沿墙速度。轻擦仍可收车，对手将你挤向墙面的冲力会抵扣这项额外减速。</p></section>
+ <section><h3>复位与暂停</h3><p>长按 <kbd>R</kbd> 或复位键一秒请求回到赛道。按 <kbd>Esc</kbd> 或暂停按钮休息。</p></section>
+</div></dialog>
+<main id="arena" hidden>
+  <div class="racebar"><button id="back" aria-label="离开比赛">← <span>挑战大厅</span></button><strong id="raceTitle"></strong><div class="race-meta"><span id="raceMode"></span><span id="raceRules"></span></div><div class="bar-right"><button id="sound"></button><button id="pause">暂停</button></div></div>
+  <div class="viewport" id="viewport"><div id="hud" class="hud">
+    <section class="timing-board" aria-label="圈数与排名">
+      <div class="timing-head"><div class="lap-counter"><small>圈数</small><strong id="lap">1 / 3 圈</strong></div><div class="timer"><small>比赛用时</small><b id="clock">00:00.00</b></div></div>
+      <div class="ranks" id="ranks"></div><div class="kit-hud" id="kitHUD"></div>
+    </section>
+    <div class="tach" aria-label="车速"><strong id="driveGear" hidden></strong><span id="speed">0</span><small>KM/H</small></div>
+    <div class="drift-hud"><b id="driftState">抓地</b><span id="slipAngle">侧滑 0°</span><span id="steerReadout">舵量 0%</span></div>
+    <div class="course-instruments"><div class="map-panel"><canvas id="mini"></canvas></div>
+    <div class="boost-hud" aria-label="焦点车助推状态">
+      <div id="draftMeter" class="boost-meter draft"><b>尾流</b><span>寻找车尾</span><i></i></div>
+      <div id="turboMeter" class="boost-meter turbo"><b>小喷</b><span>等待漂移</span><div class="tier-track" aria-hidden="true"><i></i><i></i><i></i></div></div>
+      <small id="turboReason" hidden></small>
+    </div></div>
+    <div id="status" class="status" role="status"></div>
+  </div>
+  <button type="button" id="endVictory" hidden>查看成绩</button>
+  <div id="overlay" class="overlay" hidden><section class="panel" aria-labelledby="overTitle"><div class="kicker" id="overKicker"></div><h2 id="overTitle"></h2><p id="overText"></p>
+    <ol id="finishOrder" aria-label="本场成绩" hidden></ol>
+    <details id="pauseHelp" hidden><summary>驾驶操作</summary><p></p></details>
+    <div id="overButtons"></div></section></div>
+  <div id="startlights" hidden><b id="startText"></b><span id="startHint"></span><button id="skip" class="outline">跳过亮相</button></div>
+  <div id="pads" class="pads" hidden><div id="steerPad" class="steer-pad" aria-label="水平滑动转向，松手回正"><span>左</span><i></i><span>右</span><b id="steerHandle"></b></div><div class="pedals"><button data-key="brake"><span>刹车</span><small>长按倒车</small></button><button data-key="throttle">油门</button><button data-key="drift">漂移</button></div></div>
+  </div>
+  <div class="controlbar">
+    <button type="button" id="viewOptions" aria-expanded="false" aria-controls="viewControls">视角与画质</button>
+    <div id="viewControls"><label>机位 <select id="camera"></select></label><label id="liveVoice" hidden><input type="checkbox" id="speakLive">朗读解说</label><label>画质 <select id="venueQuality"><option value="high">高</option><option value="mid">中</option><option value="low">低</option><option value="mobile">移动</option></select></label><label id="directorFocus" hidden>跟拍 <select id="lockSlot" aria-label="导播跟拍对象"></select></label><button id="focus">切换焦点</button><button id="orbitReset" hidden>环绕复位</button></div>
+    <button id="autoThrottle" aria-pressed="false">自动油门</button><button id="reset">长按复位</button><button id="help" aria-label="驾驶操作说明">操作</button><span class="keyboard">WASD / ↑↓←→ 驾驶 · Shift＋转向漂移</span>
+  </div>
+  <div id="replayBar" hidden><button id="play">播放</button><label>倍速 <select id="rate"><option>0.5</option><option selected>1</option><option>2</option><option>4</option></select></label><input type="range" id="seek" min="0" value="0" step="1" aria-label="回放时间"><select id="events" aria-label="跳到事件"><option>跳到事件</option></select></div>
+</main>
+<div role="alert" id="toast" hidden></div>
+<script type="module" src="./lobby/lobby.js"></script>
+<script type="module" src="./lobby/fullscreen.js"></script>
+</body></html>

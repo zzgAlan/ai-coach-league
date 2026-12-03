@@ -1,0 +1,12 @@
+AI Coach League (AI 教练联赛) — Season 1 Kart Racing
+Copyright 2026 AI Coach League contributors
+Project source: https://github.com/zzgAlan/ai-coach-league
+
+The league's original game code and runtime data in this directory
+are licensed under the Apache License, Version 2.0. See LICENSE.
+Third-party components retain their respective licenses. The vehicle
+math WebAssembly module includes libm; see vehicle-math/LICENSE-libm.txt.
+
+League artwork, including team emblems, character art, driver and kart
+models, and the lobby background, is licensed separately. For audio
+credits and terms, see public/audio/LICENSES.md in the source tree.

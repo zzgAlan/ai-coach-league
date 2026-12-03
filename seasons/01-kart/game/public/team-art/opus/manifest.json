@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "teamId": "opus",
+  "number": 39,
+  "wheelPaint": "#F7F2E8",
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "cf3beb4e482734de503d53961cdc4ac529ab52ab0631275b8b85bbc651e1605d"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "41d37d731ccc56e015eb6835d126caeea77b557bb898b756e21b144c477a3d23"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "5186243d746f571a66519fbbc9f3d701ea4b0c3d92effd9211c5ff79a3ea7331"
+  }
+}

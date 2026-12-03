@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">量程队原创队徽：量程表</title>
+  <desc id="desc">碳墨灰盾形外轮廓，尺刻黄量程弧与五道刻度，弧内一道铝白高光，刻线绿指针指向右上，碳墨灰环形中心轴，底部碳墨灰零位刻度尺。</desc>
+
+  <!--
+    全部图形均为描边式结构，不依赖大面积底色填充：
+    把四个色值替换为同一色，即得单色刺绣版；
+    隐藏 <g id="crest-detail"> 即得最简版本（外轮廓 + 量程弧 + 指针 + 中心轴），可直接印在教练衣服上。
+  -->
+
+  <g id="crest-core">
+    <!-- 盾形外轮廓 -->
+    <path d="M400 66 L656 190 L656 428 C656 588 538 698 400 744 C262 698 144 588 144 428 L144 190 Z"
+          fill="none" stroke="#262A31" stroke-width="30" stroke-linejoin="round"/>
+    <!-- 量程弧：上半圈刻度盘 -->
+    <path d="M240 398 A170 170 0 0 1 560 398"
+          fill="none" stroke="#F2C744" stroke-width="28" stroke-linecap="round"/>
+    <!-- 弧内铝白高光：量具上的反光 -->
+    <path d="M249 401 A160 160 0 0 1 551 401"
+          fill="none" stroke="#F2F4F5" stroke-width="6" stroke-linecap="round"/>
+    <!-- 中心轴：环形，量程读数的原点 -->
+    <circle cx="400" cy="452" r="44" fill="none" stroke="#262A31" stroke-width="22"/>
+    <!-- 指针：指向右上读数，压过中心环 -->
+    <path d="M400 452 L508 344" fill="none" stroke="#57D98B" stroke-width="24" stroke-linecap="round"/>
+  </g>
+
+  <g id="crest-detail">
+    <!-- 量程刻度 -->
+    <path d="M272 408 L242 398" stroke="#F2C744" stroke-width="20" stroke-linecap="round"/>
+    <path d="M322 340 L303 314" stroke="#F2C744" stroke-width="20" stroke-linecap="round"/>
+    <path d="M400 322 L400 276" stroke="#F2C744" stroke-width="22" stroke-linecap="round"/>
+    <path d="M478 340 L497 314" stroke="#F2C744" stroke-width="20" stroke-linecap="round"/>
+    <path d="M528 408 L558 398" stroke="#F2C744" stroke-width="20" stroke-linecap="round"/>
+    <!-- 零位尺：量程的基准，长短刻线交替 -->
+    <path d="M250 596 L550 596" stroke="#262A31" stroke-width="24" stroke-linecap="round"/>
+    <path d="M300 596 L300 558" stroke="#262A31" stroke-width="18" stroke-linecap="round"/>
+    <path d="M350 596 L350 572" stroke="#262A31" stroke-width="18" stroke-linecap="round"/>
+    <path d="M400 596 L400 558" stroke="#262A31" stroke-width="18" stroke-linecap="round"/>
+    <path d="M450 596 L450 572" stroke="#262A31" stroke-width="18" stroke-linecap="round"/>
+    <path d="M500 596 L500 558" stroke="#262A31" stroke-width="18" stroke-linecap="round"/>
+  </g>
+</svg>

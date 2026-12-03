@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-64 -64 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">听潮原创队徽「微瞳」</title>
+  <desc id="desc">上下两片错位折带围成向右开口的几何眼，中央为信号珊瑚色菱形瞳孔。</desc>
+  <g id="jianwei-mark">
+    <path fill="#16283C" d="M-52-4-14-42H34L52-24 36-8 24-20H-8L-34 6H-44Z"/>
+    <path fill="#16283C" d="M-52 12-38-4-26 8V12L-8 30H18L38 10 52 24 24 52H-14Z"/>
+    <path fill="#FF6846" d="M2-12 18 4 2 20-14 4Z"/>
+  </g>
+</svg>

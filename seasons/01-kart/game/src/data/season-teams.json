@@ -1,0 +1,58 @@
+[
+  {
+    "teamId": "glm",
+    "number": 31,
+    "displayName": "长明社",
+    "driverName": "阿横",
+    "primaryColor": "#12454B"
+  },
+  {
+    "teamId": "deepseek",
+    "number": 32,
+    "displayName": "留白",
+    "driverName": "剪云",
+    "primaryColor": "#1E4B57"
+  },
+  {
+    "teamId": "doubao",
+    "number": 33,
+    "displayName": "北辰星阵",
+    "driverName": "墨斗",
+    "primaryColor": "#182C52"
+  },
+  {
+    "teamId": "kimi",
+    "number": 34,
+    "displayName": "听潮",
+    "driverName": "汀汀",
+    "primaryColor": "#16283C"
+  },
+  {
+    "teamId": "qwen",
+    "number": 35,
+    "displayName": "天行健",
+    "driverName": "阿盏",
+    "primaryColor": "#16324F"
+  },
+  {
+    "teamId": "step5",
+    "number": 36,
+    "displayName": "乘风破浪",
+    "driverName": "阿屿",
+    "primaryColor": "#101B2D"
+  },
+  {
+    "teamId": "gpt",
+    "number": 38,
+    "displayName": "日月星辰",
+    "driverName": "栗勺",
+    "primaryColor": "#493480"
+  },
+  {
+    "teamId": "opus",
+    "number": 39,
+    "displayName": "纸上万物",
+    "driverName": "卯卯",
+    "primaryColor": "#C73E66"
+  }
+]

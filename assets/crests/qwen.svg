@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">天行健 · 定音徽</title>
+  <desc id="desc">深海蓝圆章上，一枚双齿向上、短柄向下的金色音叉夹住一颗青色菱形。</desc>
+  <g id="emblem">
+    <circle cx="120" cy="120" r="110" fill="#16324F"/>
+    <path d="M86 62V119C86 140 101 155 120 155S154 140 154 119V62M120 156V185" fill="none" stroke="#E9B65F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M120 81L133 99L120 117L107 99Z" fill="#60D5C8"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+@media (min-width: 851px) {
+  .public-lobby .paddock-width {
+    width: calc(100% - clamp(40px, 5vw, 112px));
+  }
+  .lobby-grid {
+    grid-template-columns: minmax(0, 1fr) clamp(330px, 34vw, 610px);
+  }
+}
+
+.fullscreen-toggle {
+  min-height: 36px;
+  padding: 5px 12px;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.fullscreen-toggle:hover { background: #2e3546; }
+@media (max-width: 680px) {
+  .public-lobby .mast-row { gap: 8px; }
+  .mast .fullscreen-toggle { min-height: 40px; padding-inline: 7px; font-size: 13px; }
+  .racebar .fullscreen-toggle { font-size: 12px; }
+}

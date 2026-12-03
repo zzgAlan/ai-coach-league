@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "teamId": "example",
+  "displayName": "赤狐试车队",
+  "driverName": "赤狐",
+  "number": 7,
+  "primaryColor": "#eb5139",
+  "greeting": "发车见！",
+  "gesture": "wave",
+  "coachModel": "baseline",
+  "coachVersion": "0.1",
+  "artManifest": null
+}

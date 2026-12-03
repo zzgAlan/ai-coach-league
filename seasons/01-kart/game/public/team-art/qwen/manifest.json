@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "teamId": "qwen",
+  "number": 35,
+  "wheelPaint": "#D4B477",
+  "rig": {
+    "trophyR": "trophyR"
+  },
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "674919e513a4d5ce239632d9b1aec3d394fcc4d04e8ef597f4dc100c4c880acf"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "48068c196e1be77e8b15ae10784c1a217d19c29ce0e213cbc7d8c57029f6fb39"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "d29f777863eda703ede7f7450b40e7f35fdbc0c620b80adc6762627af5c022a4"
+  }
+}

@@ -1,0 +1,1808 @@
+{
+ "schema": "kart.s1.venue/1",
+ "trackId": "grand-circuit",
+ "name": "绿谷赛车公园",
+ "reserve": [
+  {
+   "id": "tower-sightline",
+   "from": 593.218721,
+   "to": 812.417607,
+   "target": "water-tower",
+   "radius": 6
+  },
+  {
+   "id": "a-boards",
+   "from": 40.0,
+   "to": 159.0,
+   "target": "board-25",
+   "radius": 2.5,
+   "except": [
+    "board-100",
+    "board-50",
+    "board-25"
+   ]
+  },
+  {
+   "id": "v10-chevrons",
+   "from": 1231.507202,
+   "to": 1289.807202,
+   "target": "chevron-1",
+   "radius": 4,
+   "except": [
+    "chevron-1",
+    "chevron-2"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "board-100",
+   "kind": "brakeBoard",
+   "at": {
+    "s": 59.206064,
+    "side": "R",
+    "gap": 0.775
+   },
+   "size": [
+    0.2,
+    3.05,
+    2.5
+   ],
+   "existing": true,
+   "label": false,
+   "note": "现有 board()：面板 3.05×1.6，中心离路面边线 2.3 m、高 1.7 m"
+  },
+  {
+   "id": "board-50",
+   "kind": "brakeBoard",
+   "at": {
+    "s": 109.206064,
+    "side": "R",
+    "gap": 0.775
+   },
+   "size": [
+    0.2,
+    3.05,
+    2.5
+   ],
+   "existing": true,
+   "label": false,
+   "note": "现有 board()：面板 3.05×1.6，中心离路面边线 2.3 m、高 1.7 m"
+  },
+  {
+   "id": "board-25",
+   "kind": "brakeBoard",
+   "at": {
+    "s": 134.206064,
+    "side": "R",
+    "gap": 0.775
+   },
+   "size": [
+    0.2,
+    3.05,
+    2.5
+   ],
+   "existing": true,
+   "label": false,
+   "note": "现有 board()：面板 3.05×1.6，中心离路面边线 2.3 m、高 1.7 m"
+  },
+  {
+   "id": "chevron-1",
+   "kind": "brakeBoard",
+   "at": {
+    "s": 1287.782957,
+    "side": "R",
+    "gap": 0.7
+   },
+   "size": [
+    0.2,
+    2.8,
+    2.6
+   ],
+   "existing": true,
+   "label": false,
+   "note": "现有 board(amber)：面板 2.8×1.35，中心 2.1 m、高 1.85 m"
+  },
+  {
+   "id": "chevron-2",
+   "kind": "brakeBoard",
+   "at": {
+    "s": 1297.782957,
+    "side": "R",
+    "gap": 0.7
+   },
+   "size": [
+    0.2,
+    2.8,
+    2.6
+   ],
+   "existing": true,
+   "label": false,
+   "note": "同上"
+  },
+  {
+   "id": "water-tower",
+   "kind": "waterTower",
+   "xy": [
+    -83.368816,
+    362.200781
+   ],
+   "size": [
+    8.4,
+    8.4,
+    15.3
+   ],
+   "round": true,
+   "existing": true
+  },
+  {
+   "id": "main-grandstand",
+   "kind": "grandstand",
+   "at": {
+    "s": -12.0,
+    "side": "R",
+    "gap": 6
+   },
+   "size": [
+    90,
+    16,
+    12
+   ],
+   "rows": 12,
+   "roof": true,
+   "crowd": {
+    "zone": "Z1",
+    "count": 640,
+    "pose": "seated"
+   }
+  },
+  {
+   "id": "mgs-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": -60.0,
+    "to": 36.0,
+    "side": "R",
+    "gap": 4.2,
+    "depth": 0.15,
+    "height": 3.5
+   }
+  },
+  {
+   "id": "mgs-led",
+   "kind": "ledRibbon",
+   "span": {
+    "from": -62.0,
+    "to": 40.0,
+    "side": "R",
+    "gap": 0.4,
+    "depth": 0.3,
+    "height": 1.0
+   },
+   "text": "main"
+  },
+  {
+   "id": "pit-wall",
+   "kind": "pitWall",
+   "span": {
+    "from": -48.0,
+    "to": 48.0,
+    "side": "L",
+    "gap": 2.4,
+    "depth": 0.5,
+    "height": 1.2
+   },
+   "minGap": 2.2
+  },
+  {
+   "id": "pit-lane",
+   "kind": "pitLane",
+   "span": {
+    "from": -50.0,
+    "to": 50.0,
+    "side": "L",
+    "gap": 3.0,
+    "depth": 9,
+    "height": 0.02
+   },
+   "ground": true
+  },
+  {
+   "id": "pit-building",
+   "kind": "pitBuilding",
+   "at": {
+    "s": -4.0,
+    "side": "L",
+    "gap": 12.5
+   },
+   "size": [
+    72,
+    13,
+    7.5
+   ],
+   "garages": 8,
+   "roofDeck": true,
+   "booth": true
+  },
+  {
+   "id": "timing-tower",
+   "kind": "timingTower",
+   "at": {
+    "s": 44.0,
+    "side": "L",
+    "gap": 4.5
+   },
+   "size": [
+    2.6,
+    2.6,
+    15
+   ]
+  },
+  {
+   "id": "podium",
+   "kind": "podium",
+   "at": {
+    "s": -60.0,
+    "side": "L",
+    "gap": 13
+   },
+   "size": [
+    10,
+    7,
+    3.2
+   ]
+  },
+  {
+   "id": "team-tent-a",
+   "kind": "teamTent",
+   "at": {
+    "s": -28.0,
+    "side": "L",
+    "gap": 30
+   },
+   "size": [
+    12,
+    9,
+    4.8
+   ],
+   "team": "left"
+  },
+  {
+   "id": "team-tent-b",
+   "kind": "teamTent",
+   "at": {
+    "s": -10.0,
+    "side": "L",
+    "gap": 30
+   },
+   "size": [
+    12,
+    9,
+    4.8
+   ],
+   "team": "right"
+  },
+  {
+   "id": "paddock-trucks",
+   "kind": "propCluster",
+   "at": {
+    "s": 12.0,
+    "side": "L",
+    "gap": 30
+   },
+   "size": [
+    30,
+    10,
+    4
+   ],
+   "props": "truck*3"
+  },
+  {
+   "id": "big-screen-main",
+   "kind": "bigScreen",
+   "at": {
+    "s": -36.0,
+    "side": "L",
+    "gap": 27
+   },
+   "size": [
+    12,
+    1.4,
+    9.5
+   ],
+   "faces": "R"
+  },
+  {
+   "id": "parking",
+   "kind": "parking",
+   "at": {
+    "s": -12.0,
+    "side": "R",
+    "gap": 30
+   },
+   "size": [
+    110,
+    36,
+    0.05
+   ],
+   "ground": true,
+   "cars": 90
+  },
+  {
+   "id": "a-tyres",
+   "kind": "tyreBarrier",
+   "span": {
+    "from": 150.0,
+    "to": 200.0,
+    "side": "R",
+    "gap": 1.0,
+    "depth": 1.2,
+    "height": 0.9
+   }
+  },
+  {
+   "id": "a-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 138.0,
+    "to": 206.0,
+    "side": "R",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.5
+   }
+  },
+  {
+   "id": "a-stand",
+   "kind": "bleacher",
+   "span": {
+    "from": 142.0,
+    "to": 202.0,
+    "side": "R",
+    "gap": 5.5,
+    "depth": 10,
+    "height": 6
+   },
+   "rows": 7,
+   "crowd": {
+    "zone": "Z2",
+    "count": 230,
+    "pose": "seated"
+   }
+  },
+  {
+   "id": "a-led",
+   "kind": "ledRibbon",
+   "span": {
+    "from": 140.0,
+    "to": 149.0,
+    "side": "R",
+    "gap": 0.4,
+    "depth": 0.3,
+    "height": 1.0
+   },
+   "text": "corner"
+  },
+  {
+   "id": "a-photographer",
+   "kind": "photographer",
+   "at": {
+    "s": 190.0,
+    "side": "R",
+    "gap": 2.2
+   },
+   "size": [
+    1,
+    1,
+    1.8
+   ]
+  },
+  {
+   "id": "billboard-a",
+   "kind": "billboard",
+   "at": {
+    "s": 165.0,
+    "side": "R",
+    "gap": 24
+   },
+   "size": [
+    18,
+    1.2,
+    8
+   ],
+   "text": "S1"
+  },
+  {
+   "id": "v2-bank",
+   "kind": "spectatorBank",
+   "span": {
+    "from": 236.0,
+    "to": 292.0,
+    "side": "L",
+    "gap": 6.5,
+    "depth": 10,
+    "height": 2.5
+   },
+   "crowd": {
+    "zone": "Z3",
+    "count": 90,
+    "pose": "standing"
+   }
+  },
+  {
+   "id": "v2-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 236.0,
+    "to": 292.0,
+    "side": "L",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.0
+   }
+  },
+  {
+   "id": "v3-bank",
+   "kind": "spectatorBank",
+   "span": {
+    "from": 298.0,
+    "to": 374.0,
+    "side": "R",
+    "gap": 6.5,
+    "depth": 12,
+    "height": 3
+   },
+   "crowd": {
+    "zone": "Z3",
+    "count": 170,
+    "pose": "mixed"
+   },
+   "props": "picnic,umbrella,tent"
+  },
+  {
+   "id": "v3-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 298.0,
+    "to": 432.973374,
+    "side": "R",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.0
+   }
+  },
+  {
+   "id": "v5-tyres",
+   "kind": "tyreBarrier",
+   "span": {
+    "from": 545.940167,
+    "to": 602.406698,
+    "side": "R",
+    "gap": 1.3,
+    "depth": 1.2,
+    "height": 0.9
+   }
+  },
+  {
+   "id": "v5-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 539.625521,
+    "to": 607.656971,
+    "side": "R",
+    "gap": 3.6,
+    "depth": 0.15,
+    "height": 3.5
+   }
+  },
+  {
+   "id": "v5-stand",
+   "kind": "bleacher",
+   "span": {
+    "from": 542.198093,
+    "to": 602.198093,
+    "side": "R",
+    "gap": 5.5,
+    "depth": 9,
+    "height": 5
+   },
+   "rows": 6,
+   "crowd": {
+    "zone": "Z4",
+    "count": 150,
+    "pose": "seated"
+   }
+  },
+  {
+   "id": "back-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 615.53238,
+    "to": 788.79138,
+    "side": "L",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.0
+   }
+  },
+  {
+   "id": "back-crowd",
+   "kind": "standingArea",
+   "span": {
+    "from": 636.16188,
+    "to": 768.16188,
+    "side": "L",
+    "gap": 5,
+    "depth": 6,
+    "height": 1.8
+   },
+   "crowd": {
+    "zone": "Z5",
+    "count": 160,
+    "pose": "standing"
+   }
+  },
+  {
+   "id": "back-led",
+   "kind": "ledRibbon",
+   "span": {
+    "from": 641.783744,
+    "to": 783.541107,
+    "side": "R",
+    "gap": 0.4,
+    "depth": 0.3,
+    "height": 1.0
+   },
+   "text": "speed"
+  },
+  {
+   "id": "b-tyres",
+   "kind": "tyreBarrier",
+   "span": {
+    "from": 799.291926,
+    "to": 879.071212,
+    "side": "R",
+    "gap": 0.6,
+    "depth": 1.2,
+    "height": 0.9
+   }
+  },
+  {
+   "id": "b-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 854.587752,
+    "to": 902.587752,
+    "side": "R",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.5
+   }
+  },
+  {
+   "id": "b-stand",
+   "kind": "grandstand",
+   "span": {
+    "from": 856.587752,
+    "to": 900.587752,
+    "side": "R",
+    "gap": 5.5,
+    "depth": 12,
+    "height": 8
+   },
+   "rows": 9,
+   "roof": true,
+   "crowd": {
+    "zone": "Z6",
+    "count": 260,
+    "pose": "seated"
+   }
+  },
+  {
+   "id": "b-photographer",
+   "kind": "photographer",
+   "at": {
+    "s": 822.587752,
+    "side": "L",
+    "gap": 2.2
+   },
+   "size": [
+    1,
+    1,
+    1.8
+   ]
+  },
+  {
+   "id": "c-tyres",
+   "kind": "tyreBarrier",
+   "span": {
+    "from": 1089.641517,
+    "to": 1136.507202,
+    "side": "L",
+    "gap": 0.6,
+    "depth": 1.2,
+    "height": 0.9
+   }
+  },
+  {
+   "id": "c-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 1068.584487,
+    "to": 1142.507202,
+    "side": "L",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.0
+   }
+  },
+  {
+   "id": "c-terrace",
+   "kind": "standingArea",
+   "span": {
+    "from": 1088.507202,
+    "to": 1140.507202,
+    "side": "L",
+    "gap": 5.5,
+    "depth": 9,
+    "height": 2.2
+   },
+   "crowd": {
+    "zone": "Z7",
+    "count": 180,
+    "pose": "standing"
+   }
+  },
+  {
+   "id": "big-screen-c",
+   "kind": "bigScreen",
+   "at": {
+    "s": 1114.507202,
+    "side": "L",
+    "gap": 22
+   },
+   "size": [
+    9,
+    1.2,
+    7.5
+   ],
+   "faces": "track"
+  },
+  {
+   "id": "c-photographer",
+   "kind": "photographer",
+   "at": {
+    "s": 1126.507202,
+    "side": "R",
+    "gap": 2.2
+   },
+   "size": [
+    1,
+    1,
+    1.8
+   ]
+  },
+  {
+   "id": "footbridge",
+   "kind": "footBridge",
+   "at": {
+    "s": 1230.507202,
+    "side": "L",
+    "gap": -10
+   },
+   "size": [
+    3.2,
+    30,
+    1.4
+   ],
+   "overhead": true,
+   "deckHeight": 6.0,
+   "legs": [
+    {
+     "s": 1230.507202,
+     "side": "L",
+     "gap": 2.6,
+     "size": [
+      3.2,
+      2.4,
+      7.4
+     ]
+    },
+    {
+     "s": 1230.507202,
+     "side": "R",
+     "gap": 2.6,
+     "size": [
+      3.2,
+      2.4,
+      7.4
+     ]
+    }
+   ],
+   "text": "bridge"
+  },
+  {
+   "id": "v0-tyres",
+   "kind": "tyreBarrier",
+   "span": {
+    "from": 1360.507202,
+    "to": 1412.507202,
+    "side": "R",
+    "gap": 0.6,
+    "depth": 1.2,
+    "height": 0.9
+   }
+  },
+  {
+   "id": "v0-fence",
+   "kind": "fenceLine",
+   "span": {
+    "from": 1354.507202,
+    "to": 1418.507202,
+    "side": "R",
+    "gap": 3.4,
+    "depth": 0.15,
+    "height": 3.5
+   }
+  },
+  {
+   "id": "v0-stand",
+   "kind": "bleacher",
+   "span": {
+    "from": 1356.507202,
+    "to": 1416.507202,
+    "side": "R",
+    "gap": 5.5,
+    "depth": 10,
+    "height": 6
+   },
+   "rows": 7,
+   "crowd": {
+    "zone": "Z8",
+    "count": 210,
+    "pose": "seated"
+   }
+  },
+  {
+   "id": "lake",
+   "kind": "lake",
+   "xy": [
+    180,
+    78
+   ],
+   "size": [
+    0,
+    60,
+    0.02
+   ],
+   "round": true,
+   "ground": true,
+   "props": "dock,ducks,reeds"
+  },
+  {
+   "id": "balloons",
+   "kind": "hotAirBalloon",
+   "xy": [
+    150,
+    420
+   ],
+   "size": [
+    0,
+    0,
+    0
+   ],
+   "overhead": true,
+   "count": 2
+  },
+  {
+   "id": "blimp",
+   "kind": "blimp",
+   "xy": [
+    150,
+    135
+   ],
+   "size": [
+    0,
+    0,
+    0
+   ],
+   "overhead": true,
+   "orbitRadius": 170,
+   "altitude": 70
+  },
+  {
+   "id": "post-12",
+   "kind": "marshalPost",
+   "at": {
+    "s": 12.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-42",
+   "kind": "marshalPost",
+   "at": {
+    "s": 42.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-72",
+   "kind": "marshalPost",
+   "at": {
+    "s": 72.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-102",
+   "kind": "marshalPost",
+   "at": {
+    "s": 102.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-132",
+   "kind": "marshalPost",
+   "at": {
+    "s": 132.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-162",
+   "kind": "marshalPost",
+   "at": {
+    "s": 162.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-192",
+   "kind": "marshalPost",
+   "at": {
+    "s": 192.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-222",
+   "kind": "marshalPost",
+   "at": {
+    "s": 222.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-252",
+   "kind": "marshalPost",
+   "at": {
+    "s": 252.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-282",
+   "kind": "marshalPost",
+   "at": {
+    "s": 282.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-312",
+   "kind": "marshalPost",
+   "at": {
+    "s": 312.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-342",
+   "kind": "marshalPost",
+   "at": {
+    "s": 342.0,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-372",
+   "kind": "marshalPost",
+   "at": {
+    "s": 426.096071,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-402",
+   "kind": "marshalPost",
+   "at": {
+    "s": 510.707183,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-432",
+   "kind": "marshalPost",
+   "at": {
+    "s": 541.730403,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-462",
+   "kind": "marshalPost",
+   "at": {
+    "s": 572.198093,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-492",
+   "kind": "marshalPost",
+   "at": {
+    "s": 605.031834,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-522",
+   "kind": "marshalPost",
+   "at": {
+    "s": 644.40888,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-552",
+   "kind": "marshalPost",
+   "at": {
+    "s": 683.785925,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-582",
+   "kind": "marshalPost",
+   "at": {
+    "s": 723.162971,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-612",
+   "kind": "marshalPost",
+   "at": {
+    "s": 762.540016,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-642",
+   "kind": "marshalPost",
+   "at": {
+    "s": 801.917062,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-672",
+   "kind": "marshalPost",
+   "at": {
+    "s": 834.587752,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-702",
+   "kind": "marshalPost",
+   "at": {
+    "s": 884.335469,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-732",
+   "kind": "marshalPost",
+   "at": {
+    "s": 963.299334,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-762",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1042.263199,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-852",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1166.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-882",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1196.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-912",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1226.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-942",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1256.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-972",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1286.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-1002",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1316.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-1032",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1346.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-1062",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1376.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false,
+   "flagMarshal": true
+  },
+  {
+   "id": "post-1092",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1406.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-1122",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1436.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  },
+  {
+   "id": "post-1152",
+   "kind": "marshalPost",
+   "at": {
+    "s": 1466.507202,
+    "side": "L",
+    "gap": 1.25
+   },
+   "size": [
+    0.17,
+    0.17,
+    1.4
+   ],
+   "label": false
+  }
+ ],
+ "cameras": [
+  {
+   "id": "TV01",
+   "type": "tower",
+   "at": {
+    "s": -12.0,
+    "side": "R",
+    "gap": 6.8
+   },
+   "h": 14.5,
+   "cover": [
+    -80.0,
+    70.0
+   ],
+   "role": "主看台顶 · 发车/冲线/起跑直道",
+   "mountedOn": "main-grandstand",
+   "fov": [
+    8,
+    48
+   ]
+  },
+  {
+   "id": "TV02",
+   "type": "trackside",
+   "at": {
+    "s": 178.0,
+    "side": "R",
+    "gap": 6.4
+   },
+   "h": 9.5,
+   "cover": [
+    100.0,
+    235.0
+   ],
+   "role": "A 弯外高位 · 重刹与首弯争位",
+   "mountedOn": "a-stand",
+   "fov": [
+    6,
+    40
+   ]
+  },
+  {
+   "id": "TV03",
+   "type": "trackside",
+   "at": {
+    "s": 300.0,
+    "side": "L",
+    "gap": 16
+   },
+   "h": 6,
+   "cover": [
+    235.0,
+    345.0
+   ],
+   "role": "S 弯内侧 · 连续换向",
+   "fov": [
+    8,
+    42
+   ]
+  },
+  {
+   "id": "TV04",
+   "type": "trackside",
+   "at": {
+    "s": 539.625521,
+    "side": "L",
+    "gap": 14
+   },
+   "h": 6,
+   "cover": [
+    426.096071,
+    622.095221
+   ],
+   "role": "V4–V5 内侧 · V5 长左弯",
+   "fov": [
+    8,
+    42
+   ]
+  },
+  {
+   "id": "TV05",
+   "type": "trackside",
+   "at": {
+    "s": 700.849312,
+    "side": "L",
+    "gap": 13
+   },
+   "h": 5,
+   "cover": [
+    602.406698,
+    799.291926
+   ],
+   "role": "后直道内侧 · 尾流与拉出",
+   "fov": [
+    5,
+    35
+   ]
+  },
+  {
+   "id": "TV06",
+   "type": "tower",
+   "at": {
+    "s": 878.587752,
+    "side": "R",
+    "gap": 6.4
+   },
+   "h": 10,
+   "cover": [
+    762.540016,
+    989.620622
+   ],
+   "role": "B 看台顶 · B 发卡双线",
+   "mountedOn": "b-stand",
+   "fov": [
+    6,
+    40
+   ]
+  },
+  {
+   "id": "TV07",
+   "type": "trackside",
+   "at": {
+    "s": 1005.413395,
+    "side": "L",
+    "gap": 9
+   },
+   "h": 5,
+   "cover": [
+    879.071212,
+    1109.507202
+   ],
+   "role": "B→C 内侧 · 出 B 加速",
+   "fov": [
+    8,
+    42
+   ]
+  },
+  {
+   "id": "TV08",
+   "type": "trackside",
+   "at": {
+    "s": 1114.507202,
+    "side": "L",
+    "gap": 17
+   },
+   "h": 7,
+   "cover": [
+    1042.263199,
+    1182.507202
+   ],
+   "role": "C 观景台后 · C 发卡",
+   "fov": [
+    8,
+    42
+   ]
+  },
+  {
+   "id": "TV09",
+   "type": "trackside",
+   "at": {
+    "s": 1309.507202,
+    "side": "L",
+    "gap": 11
+   },
+   "h": 5,
+   "cover": [
+    1259.507202,
+    1356.507202
+   ],
+   "role": "V9–V10 内侧 · 第二个左弯",
+   "fov": [
+    8,
+    42
+   ]
+  },
+  {
+   "id": "TV10",
+   "type": "trackside",
+   "at": {
+    "s": 1386.507202,
+    "side": "R",
+    "gap": 6.4
+   },
+   "h": 9,
+   "cover": [
+    1334.507202,
+    1438.507202
+   ],
+   "role": "终弯看台顶 · 出终弯上直道",
+   "mountedOn": "v0-stand",
+   "fov": [
+    8,
+    42
+   ]
+  },
+  {
+   "id": "TV11",
+   "type": "trackside",
+   "at": {
+    "s": 3.0,
+    "side": "L",
+    "gap": 1.5
+   },
+   "h": 1.3,
+   "cover": [
+    -40.0,
+    25.0
+   ],
+   "role": "终点线低机位 · 冲线与照片判定",
+   "fov": [
+    10,
+    30
+   ],
+   "minCoverage": 0.8
+  },
+  {
+   "id": "RAIL1",
+   "type": "rail",
+   "rail": {
+    "from": -70.0,
+    "to": 130.0,
+    "side": "R",
+    "gap": 2.6
+   },
+   "h": 2.0,
+   "fov": [
+    28,
+    45
+   ],
+   "role": "起跑直道轨道车 · 与车同速平移"
+  },
+  {
+   "id": "JIB1",
+   "type": "crane",
+   "at": {
+    "s": -45.0,
+    "side": "L",
+    "gap": 9
+   },
+   "h": [
+    3,
+    11
+   ],
+   "role": "发车区摇臂 · 亮相与发车格"
+  },
+  {
+   "id": "BRIDGE1",
+   "type": "bridge",
+   "at": {
+    "s": 1230.507202,
+    "side": "L",
+    "gap": -5
+   },
+   "h": 7.9,
+   "fov": [
+    30,
+    55
+   ],
+   "role": "天桥机位 · 正面看来车"
+  },
+  {
+   "id": "AIR1",
+   "type": "aerial",
+   "role": "飞艇 · 全景与领跑",
+   "fov": [
+    10,
+    55
+   ],
+   "orbit": {
+    "xy": [
+     150,
+     135
+    ],
+    "r": 170,
+    "alt": 70
+   }
+  }
+ ],
+ "scatter": [
+  {
+   "id": "trees",
+   "kind": "tree",
+   "count": 420,
+   "minRoadGap": 14,
+   "maxRoadGap": 90,
+   "minItemGap": 3,
+   "seed": 11,
+   "species": [
+    "pine",
+    "round",
+    "poplar"
+   ]
+  },
+  {
+   "id": "flags",
+   "kind": "flagPole",
+   "near": [
+    "main-grandstand",
+    "a-stand",
+    "b-stand",
+    "v0-stand"
+   ],
+   "count": 24,
+   "seed": 3
+  }
+ ],
+ "corners": [
+  {
+   "id": "start-straight",
+   "name": "起跑直道",
+   "from": 1408.907202,
+   "to": 159.2
+  },
+  {
+   "id": "A",
+   "name": "A 弯",
+   "from": 159.2,
+   "to": 184.5
+  },
+  {
+   "id": "esses",
+   "name": "S 弯",
+   "from": 255.0,
+   "to": 521.207806
+  },
+  {
+   "id": "V5",
+   "name": "V5 长左弯",
+   "from": 551.097127,
+   "to": 593.098093
+  },
+  {
+   "id": "back-straight",
+   "name": "后直道",
+   "from": 593.098093,
+   "to": 813.073891
+  },
+  {
+   "id": "B",
+   "name": "B 发卡",
+   "from": 813.073891,
+   "to": 852.487752
+  },
+  {
+   "id": "B-C",
+   "name": "B–C 斜直道",
+   "from": 852.487752,
+   "to": 1097.507202
+  },
+  {
+   "id": "C",
+   "name": "C 发卡",
+   "from": 1097.507202,
+   "to": 1132.107202
+  },
+  {
+   "id": "bridge-s",
+   "name": "天桥 S 弯",
+   "from": 1187.407202,
+   "to": 1272.807202
+  },
+  {
+   "id": "V10",
+   "name": "V10 左弯",
+   "from": 1289.807202,
+   "to": 1317.407202
+  },
+  {
+   "id": "final",
+   "name": "终弯",
+   "from": 1364.907202,
+   "to": 1408.907202
+  }
+ ],
+ "sectors": [
+  [
+   0.0,
+   523.838908
+  ],
+  [
+   523.838908,
+   1097.507202
+  ],
+  [
+   1097.507202,
+   1488.866695131
+  ]
+ ],
+ "speedTraps": [
+  {
+   "id": "trap-front",
+   "s": 150.0,
+   "name": "起跑直道末端"
+  },
+  {
+   "id": "trap-back",
+   "s": 799.291926,
+   "name": "后直道末端"
+  }
+ ],
+ "battleZones": [
+  {
+   "id": "A-brake",
+   "from": 100.0,
+   "to": 190.0,
+   "name": "A 弯刹车区"
+  },
+  {
+   "id": "B-brake",
+   "from": 694.286471,
+   "to": 926.449531,
+   "name": "后直道末端到 B 出口"
+  },
+  {
+   "id": "C-entry",
+   "from": 1036.998941,
+   "to": 1132.507202,
+   "name": "C 发卡"
+  }
+ ],
+ "environment": {
+  "preset": "midday-park"
+ }
+}

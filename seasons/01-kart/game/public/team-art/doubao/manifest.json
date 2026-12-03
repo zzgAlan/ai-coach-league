@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "teamId": "doubao",
+  "number": 33,
+  "wheelPaint": "#D9AB54",
+  "rig": {
+    "trophyR": "trophyR"
+  },
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "18a33188c58ed23c0aab96322bbf3cae3e43cc696e579712c666ccbe7f0760c1"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "35d0d5ae666830bd0c3760239aa6da6424094017f945acc60ece533b3206768c"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "0eab24c4dd23b8c61baff63c2042c395c5c91abad5b844ef302dd4d221376d8e"
+  }
+}

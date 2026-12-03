@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "teamId": "glm",
+  "number": 31,
+  "wheelPaint": "#F5A524",
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "75bbc0b8b46c7cae2a2d98a1efba74d4fcd717f08fe665158c98e09cb4f243e4"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "2084ea3564440390ebcefe280651e74fe36cf1e1902ea32e53b41e2e1108d315"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "3e99b79902b14eb8712748d784d1bf1391450be5edcb14944f4f173a93f283b6"
+  }
+}

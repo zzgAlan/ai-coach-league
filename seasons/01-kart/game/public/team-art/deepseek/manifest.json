@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "teamId": "deepseek",
+  "number": 32,
+  "wheelPaint": "#EDE7DA",
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "6d570b343a92c78de629cdea9aeac5ddcd823a706f5483719faf9c2ba0758c53"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "b6054c405ba9c4e83c93635f76195c66fa615a987bb70d342048659ae3d4d0c8"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "6686f9e47237ba7f993037532437179a624a8cf10d678d1d051e6510c75762a8"
+  }
+}

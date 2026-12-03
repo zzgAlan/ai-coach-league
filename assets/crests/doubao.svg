@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>北辰星阵 队徽</title>
+  <defs>
+    <radialGradient id="badgeBg" cx="38%" cy="30%" r="85%">
+      <stop offset="0%" stop-color="#2C4478"/>
+      <stop offset="55%" stop-color="#182C52"/>
+      <stop offset="100%" stop-color="#0E1C38"/>
+    </radialGradient>
+    <linearGradient id="badgeGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8DE9E"/>
+      <stop offset="48%" stop-color="#E4B44F"/>
+      <stop offset="100%" stop-color="#B8862F"/>
+    </linearGradient>
+    <linearGradient id="badgeStar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8E4"/>
+      <stop offset="60%" stop-color="#F6E7BE"/>
+      <stop offset="100%" stop-color="#E0C283"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 外环徽章底 -->
+  <circle cx="256" cy="256" r="236" fill="url(#badgeBg)" stroke="url(#badgeGold)" stroke-width="16"/>
+  <circle cx="256" cy="256" r="208" fill="none" stroke="#F6D58A" stroke-width="2" opacity="0.55"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#E4B44F" stroke-width="2" stroke-dasharray="4 10" opacity="0.45"/>
+
+  <!-- 次级罗盘星（斜向） -->
+  <path d="M256,118 C276,196 316,236 394,256 C316,276 276,316 256,394 C236,316 196,276 118,256 C196,236 236,196 256,118 Z"
+        fill="url(#badgeGold)" opacity="0.85"/>
+
+  <!-- 主星：北辰指针，竖向拉长，指向正北 -->
+  <path d="M256,52
+           C284,172 340,228 420,256
+           C340,284 284,340 256,460
+           C228,340 172,284 92,256
+           C172,228 228,172 256,52 Z"
+        fill="url(#badgeStar)" stroke="#B8862F" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- 星轨与卫星星 -->
+  <circle cx="372" cy="140" r="9" fill="#F8DE9E"/>
+  <path d="M150,378 l5,13 l13,5 l-13,5 l-5,13 l-5,-13 l-13,-5 l13,-5 Z" fill="#F8DE9E" opacity="0.9"/>
+
+  <!-- 中心印 -->
+  <circle cx="256" cy="256" r="34" fill="#182C52" stroke="url(#badgeGold)" stroke-width="5"/>
+  <path d="M256,238 C262,250 268,252 280,256 C268,260 262,262 256,274 C250,262 244,260 232,256 C244,252 250,250 256,238 Z"
+        fill="#F6E7BE"/>
+</svg>

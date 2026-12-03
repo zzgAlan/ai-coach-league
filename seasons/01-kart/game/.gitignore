@@ -1,0 +1,4 @@
+node_modules/
+dist/
+vehicle-math/target/
+.DS_Store

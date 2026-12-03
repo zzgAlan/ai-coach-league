@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "teamId": "kimi",
+  "number": 34,
+  "wheelPaint": "#C6D1D2",
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "b5f08e3f2169ed8f5e647b4fa8b54d1a15aaf9dd3b6fb4d9bd5c32288d762ee1"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "0781a1ab261e7471462d0631c49421e5ba34e3bb13960f234379b038f801bfa1"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "3212a942a181e9f234beec143812744941f8d164ce4530f73ae619084433699b"
+  }
+}

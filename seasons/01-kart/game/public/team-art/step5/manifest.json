@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "teamId": "step5",
+  "number": 36,
+  "wheelPaint": "#F5F1E8",
+  "shell": {
+    "path": "shell.glb",
+    "sha256": "d43182381e5803c6565643a904b89b8a383201224065bd97c545a24dffe76970"
+  },
+  "driver": {
+    "path": "driver.glb",
+    "sha256": "19f61fc39dc4d85125f8b9481dc8cb75a6d76d066c4d8585672377c8c2c5e9ee"
+  },
+  "overhead": {
+    "path": "overhead.png",
+    "sha256": "99008d9cc15d16b37dd7edcb0a2dd6a176aff6e8ac53001cb44a127bb7a4d7ae"
+  }
+}

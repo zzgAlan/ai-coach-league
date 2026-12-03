@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "V6.7",
+  "node": "22.23.2",
+  "physicsHz": 60,
+  "decisionHz": 20,
+  "integrator": {
+    "numSolverIterations": 4,
+    "numInternalPgsIterations": 4,
+    "maxCcdSubsteps": 1,
+    "dt": "1/60"
+  },
+  "bodyOrder": [
+    "track:wall0-3",
+    "left",
+    "right"
+  ],
+  "wasm": {
+    "rapier_wasm2d_bg.wasm": "0570d5c822275fbadbbfe4bda0c589b039c2f41259676dc53f6679085601155d",
+    "vehicle_math.wasm": "0158f9bef6f9d4df73e34ac69dd06dd30993872ac7f0edee75bad4a4d4842b2a",
+    "emscripten-module.wasm": "0c031dd404df00f2d1ed9491a6590d014e88a50424996e5fd70feff1c931c045"
+  },
+  "rapierIntegrity": "sha512-qVwHqqpRX73ktQRqiAa/0JdBfWdzsGHg8r8d+snaZB0WRXaTs3m7GU6jN+Qf3gEjMEUqk3Rc9q87yGXHkktTbA==",
+  "rulesFiles": [
+    "src/race-conditions.mjs",
+    "src/race-state.mjs",
+    "src/race.mjs",
+    "src/replay.mjs",
+    "src/track.mjs"
+  ]
+}

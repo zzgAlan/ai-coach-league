@@ -1,0 +1,27 @@
+{
+  "name": "ai-coach-league-kart",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node cli/lock-version.mjs --check && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "verify:version": "node cli/lock-version.mjs --check"
+  },
+  "dependencies": {
+    "@dimforge/rapier2d-deterministic-compat": "0.21.0",
+    "@jitl/quickjs-wasmfile-release-sync": "0.31.0",
+    "@noble/hashes": "1.8.0",
+    "fflate": "0.8.3",
+    "quickjs-emscripten-core": "0.31.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}

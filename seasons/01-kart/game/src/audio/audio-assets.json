@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "crowd-calm-a",
+      "duration": 7.65,
+      "url": "crowd-calm-a.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 7.628
+    },
+    {
+      "id": "crowd-calm-b",
+      "duration": 19.75,
+      "url": "crowd-calm-b.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 19.728
+    },
+    {
+      "id": "crowd-excited-a",
+      "duration": 19.75,
+      "url": "crowd-excited-a.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 19.728
+    },
+    {
+      "id": "crowd-excited-b",
+      "duration": 19.75,
+      "url": "crowd-excited-b.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 19.728
+    },
+    {
+      "id": "crowd-cheer-1",
+      "duration": 3,
+      "url": "crowd-cheer-1.m4a"
+    },
+    {
+      "id": "crowd-cheer-2",
+      "duration": 3,
+      "url": "crowd-cheer-2.m4a"
+    },
+    {
+      "id": "crowd-cheer-3",
+      "duration": 3,
+      "url": "crowd-cheer-3.m4a"
+    },
+    {
+      "id": "crowd-roar-1",
+      "duration": 3.8,
+      "url": "crowd-roar-1.m4a"
+    },
+    {
+      "id": "crowd-roar-2",
+      "duration": 3.8,
+      "url": "crowd-roar-2.m4a"
+    },
+    {
+      "id": "crowd-gasp-1",
+      "duration": 1.55,
+      "url": "crowd-gasp-1.m4a"
+    },
+    {
+      "id": "crowd-gasp-2",
+      "duration": 2.25,
+      "url": "crowd-gasp-2.m4a"
+    },
+    {
+      "id": "crowd-sigh-1",
+      "duration": 1.8,
+      "url": "crowd-sigh-1.m4a"
+    },
+    {
+      "id": "crowd-sigh-2",
+      "duration": 1.8,
+      "url": "crowd-sigh-2.m4a"
+    },
+    {
+      "id": "crowd-applause-1",
+      "duration": 4.4,
+      "url": "crowd-applause-1.m4a"
+    },
+    {
+      "id": "crowd-applause-2",
+      "duration": 4.5,
+      "url": "crowd-applause-2.m4a"
+    },
+    {
+      "id": "crowd-whistle",
+      "duration": 1.2,
+      "url": "crowd-whistle.m4a"
+    },
+    {
+      "id": "crowd-airhorn",
+      "duration": 1.5,
+      "url": "crowd-airhorn.m4a"
+    },
+    {
+      "id": "crowd-drum",
+      "duration": 1.8,
+      "url": "crowd-drum.m4a"
+    },
+    {
+      "id": "impact-wall-mid",
+      "duration": 0.45,
+      "url": "impact-wall-mid.m4a"
+    },
+    {
+      "id": "impact-wall-heavy",
+      "duration": 0.9,
+      "url": "impact-wall-heavy.m4a"
+    },
+    {
+      "id": "scrape-loop",
+      "duration": 2,
+      "url": "scrape-loop.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 1.978
+    },
+    {
+      "id": "tyrewall-boing",
+      "duration": 0.48,
+      "url": "tyrewall-boing.m4a"
+    },
+    {
+      "id": "contact-clack",
+      "duration": 0.26,
+      "url": "contact-clack.m4a"
+    },
+    {
+      "id": "contact-thump",
+      "duration": 0.32,
+      "url": "contact-thump.m4a"
+    },
+    {
+      "id": "boost-release",
+      "duration": 0.62,
+      "url": "boost-release.m4a"
+    },
+    {
+      "id": "boost-flame-loop",
+      "duration": 1,
+      "url": "boost-flame-loop.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 0.978
+    },
+    {
+      "id": "slip-whoosh",
+      "duration": 0.8,
+      "url": "slip-whoosh.m4a"
+    },
+    {
+      "id": "chime-tier",
+      "duration": 0.5,
+      "url": "chime-tier.m4a"
+    },
+    {
+      "id": "radio-beep",
+      "duration": 0.25,
+      "url": "radio-beep.m4a"
+    },
+    {
+      "id": "whistle",
+      "duration": 0.55,
+      "url": "whistle.m4a"
+    },
+    {
+      "id": "reset-thunk",
+      "duration": 0.3,
+      "url": "reset-thunk.m4a"
+    },
+    {
+      "id": "bell-lastlap",
+      "duration": 1.5,
+      "url": "bell-lastlap.m4a"
+    },
+    {
+      "id": "airhorn-finish",
+      "duration": 1.5,
+      "url": "airhorn-finish.m4a"
+    },
+    {
+      "id": "flag-wave",
+      "duration": 1.2,
+      "url": "flag-wave.m4a"
+    },
+    {
+      "id": "amb-park-wind",
+      "duration": 22,
+      "url": "amb-park-wind.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 21.978
+    },
+    {
+      "id": "amb-generator",
+      "duration": 20,
+      "url": "amb-generator.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 19.978
+    },
+    {
+      "id": "amb-flags",
+      "duration": 20,
+      "url": "amb-flags.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 19.978
+    },
+    {
+      "id": "balloon-burner",
+      "duration": 2.3,
+      "url": "balloon-burner.m4a"
+    },
+    {
+      "id": "stinger-wipe",
+      "duration": 0.5,
+      "url": "stinger-wipe.m4a"
+    },
+    {
+      "id": "stinger-replay",
+      "duration": 0.8,
+      "url": "stinger-replay.m4a"
+    },
+    {
+      "id": "ui-toast",
+      "duration": 0.32,
+      "url": "ui-toast.m4a"
+    },
+    {
+      "id": "victory-fanfare",
+      "duration": 3.1,
+      "url": "victory-fanfare.m4a"
+    },
+    {
+      "id": "music-intro",
+      "duration": 20,
+      "url": "music-intro.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 19.978
+    },
+    {
+      "id": "music-results",
+      "duration": 15,
+      "url": "music-results.m4a",
+      "loopStart": 0.022,
+      "loopEnd": 14.978
+    },
+    {
+      "id": "confetti-pop",
+      "duration": 1.25,
+      "url": "confetti-pop.m4a"
+    },
+    {
+      "id": "amb-park-birds",
+      "duration": 2.6,
+      "url": "amb-park-birds.m4a"
+    },
+    {
+      "id": "pa-welcome",
+      "duration": 2.5572083333333335,
+      "text": "各位观众，欢迎来到",
+      "url": "pa-welcome.m4a"
+    },
+    {
+      "id": "pa-start-soon",
+      "duration": 3.3907291666666666,
+      "text": "比赛即将开始，请回到座位",
+      "url": "pa-start-soon.m4a"
+    },
+    {
+      "id": "pa-ready",
+      "duration": 2.2320208333333333,
+      "text": "两位车手已经就位",
+      "url": "pa-ready.m4a"
+    },
+    {
+      "id": "pa-lastlap",
+      "duration": 1.2348958333333333,
+      "text": "最后一圈",
+      "url": "pa-lastlap.m4a"
+    },
+    {
+      "id": "pa-fastest",
+      "duration": 2.55525,
+      "text": "刷新本场最快圈",
+      "url": "pa-fastest.m4a"
+    },
+    {
+      "id": "pa-finish",
+      "duration": 1.5164375,
+      "text": "冲过终点",
+      "url": "pa-finish.m4a"
+    },
+    {
+      "id": "pa-attention",
+      "duration": 1.0076875,
+      "text": "请注意",
+      "url": "pa-attention.m4a"
+    },
+    {
+      "id": "pa-reset",
+      "duration": 1.192125,
+      "text": "正在复位",
+      "url": "pa-reset.m4a"
+    },
+    {
+      "id": "pa-heat-end",
+      "duration": 3.0287291666666665,
+      "text": "本场比赛结束，感谢各位",
+      "url": "pa-heat-end.m4a"
+    },
+    {
+      "id": "pa-result-soon",
+      "duration": 2.9606666666666666,
+      "text": "本组对阵结果即将公布",
+      "url": "pa-result-soon.m4a"
+    },
+    {
+      "id": "pa-applause",
+      "duration": 2.4560208333333335,
+      "text": "请为两位车手鼓掌",
+      "url": "pa-applause.m4a"
+    },
+    {
+      "id": "pa-track-grand-circuit",
+      "duration": 1.3748958333333334,
+      "text": "冠军环道",
+      "url": "pa-track-grand-circuit.m4a"
+    },
+    {
+      "id": "pa-hao",
+      "duration": 0.36835416666666665,
+      "text": "号",
+      "url": "pa-hao.m4a"
+    },
+    {
+      "id": "chant-jiayou",
+      "duration": 1.45,
+      "text": "加油！加油！",
+      "url": "chant-jiayou.m4a"
+    },
+    {
+      "id": "chant-team-red-fox",
+      "duration": 1.2738541666666667,
+      "text": "赤狐试车队",
+      "url": "chant-team-red-fox.m4a"
+    },
+    {
+      "id": "chant-team-red-fox-short",
+      "duration": 0.6951875,
+      "text": "赤狐",
+      "url": "chant-team-red-fox-short.m4a"
+    },
+    {
+      "id": "chant-team-blue-falcon-short",
+      "duration": 0.7506041666666666,
+      "text": "蓝隼",
+      "url": "chant-team-blue-falcon-short.m4a"
+    },
+    {
+      "id": "chant-team-blue-falcon",
+      "duration": 1.3702708333333333,
+      "text": "蓝隼陪练队",
+      "url": "chant-team-blue-falcon.m4a"
+    },
+    {
+      "id": "chant-team-blue-falcon-boost",
+      "duration": 1.8892083333333334,
+      "text": "蓝隼小喷教学",
+      "url": "chant-team-blue-falcon-boost.m4a"
+    },
+    {
+      "id": "chant-team-blue-weak",
+      "duration": 1.1955833333333334,
+      "text": "蓝隼 · 弱档",
+      "url": "chant-team-blue-weak.m4a"
+    },
+    {
+      "id": "chant-team-blue-mid",
+      "duration": 1.3440416666666666,
+      "text": "蓝隼 · 中档",
+      "url": "chant-team-blue-mid.m4a"
+    },
+    {
+      "id": "chant-team-blue-strong",
+      "duration": 1.2539166666666666,
+      "text": "蓝隼 · 强档",
+      "url": "chant-team-blue-strong.m4a"
+    },
+    {
+      "id": "chant-team-deepseek",
+      "duration": 0.5695625,
+      "text": "留白",
+      "url": "chant-team-deepseek.m4a"
+    },
+    {
+      "id": "chant-team-doubao",
+      "duration": 1.2920833333333333,
+      "text": "北辰星阵",
+      "url": "chant-team-doubao.m4a"
+    },
+    {
+      "id": "chant-team-glm",
+      "duration": 1.0165625,
+      "text": "长明社",
+      "url": "chant-team-glm.m4a"
+    },
+    {
+      "id": "chant-team-gpt",
+      "duration": 1.299375,
+      "text": "日月星辰",
+      "url": "chant-team-gpt.m4a"
+    },
+    {
+      "id": "chant-team-kimi",
+      "duration": 0.7809583333333333,
+      "text": "听潮",
+      "url": "chant-team-kimi.m4a"
+    },
+    {
+      "id": "chant-team-opus",
+      "duration": 1.1562083333333333,
+      "text": "纸上万物",
+      "url": "chant-team-opus.m4a"
+    },
+    {
+      "id": "chant-team-qwen",
+      "duration": 1.0995208333333333,
+      "text": "天行健",
+      "url": "chant-team-qwen.m4a"
+    },
+    {
+      "id": "chant-team-step5",
+      "duration": 1.223375,
+      "text": "乘风破浪",
+      "url": "chant-team-step5.m4a"
+    },
+    {
+      "id": "chant-go",
+      "duration": 0.6167083333333333,
+      "text": "加油！",
+      "url": "chant-go.m4a"
+    },
+    {
+      "id": "chant-hold",
+      "duration": 0.677,
+      "text": "稳住！",
+      "url": "chant-hold.m4a"
+    },
+    {
+      "id": "chant-push",
+      "duration": 0.6103333333333333,
+      "text": "冲啊！",
+      "url": "chant-push.m4a"
+    },
+    {
+      "id": "chant-keep",
+      "duration": 1.1219791666666667,
+      "text": "保持节奏！",
+      "url": "chant-keep.m4a"
+    },
+    {
+      "id": "chant-comeon",
+      "duration": 1.0591875,
+      "text": "再加把劲！",
+      "url": "chant-comeon.m4a"
+    },
+    {
+      "id": "chant-next",
+      "duration": 1.12025,
+      "text": "下个弯见！",
+      "url": "chant-next.m4a"
+    },
+    {
+      "id": "chant-nice",
+      "duration": 0.8158541666666667,
+      "text": "好样的！",
+      "url": "chant-nice.m4a"
+    },
+    {
+      "id": "chant-support",
+      "duration": 1.0933125,
+      "text": "我们挺你！",
+      "url": "chant-support.m4a"
+    },
+    {
+      "id": "pa-digit-0",
+      "duration": 0.455375,
+      "text": "零",
+      "url": "pa-digit-0.m4a"
+    },
+    {
+      "id": "chant-digit-0",
+      "duration": 0.85,
+      "text": "零！零！",
+      "url": "chant-digit-0.m4a"
+    },
+    {
+      "id": "pa-digit-1",
+      "duration": 0.3001875,
+      "text": "一",
+      "url": "pa-digit-1.m4a"
+    },
+    {
+      "id": "chant-digit-1",
+      "duration": 0.85,
+      "text": "一！一！",
+      "url": "chant-digit-1.m4a"
+    },
+    {
+      "id": "pa-digit-2",
+      "duration": 0.29070833333333335,
+      "text": "二",
+      "url": "pa-digit-2.m4a"
+    },
+    {
+      "id": "chant-digit-2",
+      "duration": 0.85,
+      "text": "二！二！",
+      "url": "chant-digit-2.m4a"
+    },
+    {
+      "id": "pa-digit-3",
+      "duration": 0.4063125,
+      "text": "三",
+      "url": "pa-digit-3.m4a"
+    },
+    {
+      "id": "chant-digit-3",
+      "duration": 0.85,
+      "text": "三！三！",
+      "url": "chant-digit-3.m4a"
+    },
+    {
+      "id": "pa-digit-4",
+      "duration": 0.33375,
+      "text": "四",
+      "url": "pa-digit-4.m4a"
+    },
+    {
+      "id": "chant-digit-4",
+      "duration": 0.85,
+      "text": "四！四！",
+      "url": "chant-digit-4.m4a"
+    },
+    {
+      "id": "pa-digit-5",
+      "duration": 0.36160416666666667,
+      "text": "五",
+      "url": "pa-digit-5.m4a"
+    },
+    {
+      "id": "chant-digit-5",
+      "duration": 0.85,
+      "text": "五！五！",
+      "url": "chant-digit-5.m4a"
+    },
+    {
+      "id": "pa-digit-6",
+      "duration": 0.3088125,
+      "text": "六",
+      "url": "pa-digit-6.m4a"
+    },
+    {
+      "id": "chant-digit-6",
+      "duration": 0.85,
+      "text": "六！六！",
+      "url": "chant-digit-6.m4a"
+    },
+    {
+      "id": "pa-digit-7",
+      "duration": 0.37316666666666665,
+      "text": "七",
+      "url": "pa-digit-7.m4a"
+    },
+    {
+      "id": "chant-digit-7",
+      "duration": 0.85,
+      "text": "七！七！",
+      "url": "chant-digit-7.m4a"
+    },
+    {
+      "id": "pa-digit-8",
+      "duration": 0.30175,
+      "text": "八",
+      "url": "pa-digit-8.m4a"
+    },
+    {
+      "id": "chant-digit-8",
+      "duration": 0.85,
+      "text": "八！八！",
+      "url": "chant-digit-8.m4a"
+    },
+    {
+      "id": "pa-digit-9",
+      "duration": 0.3830208333333333,
+      "text": "九",
+      "url": "pa-digit-9.m4a"
+    },
+    {
+      "id": "chant-digit-9",
+      "duration": 0.85,
+      "text": "九！九！",
+      "url": "chant-digit-9.m4a"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.kart-audio-panel{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(24rem,calc(100vw - 2rem));max-height:90dvh;padding:1.3rem 1.4rem;border:1px solid #537573;border-radius:12px;background:#14282c;color:#f2f6f4;box-shadow:0 12px 55px #08141599;font:500 15px/1.5 system-ui,sans-serif}
+.kart-audio-panel::backdrop{background:#06141694}
+.kart-audio-panel h2{margin:0 0 .8rem;font-size:1.25rem;color:inherit}
+.kart-audio-panel label{display:grid;grid-template-columns:6rem 1fr 3rem;align-items:center;gap:.5rem;margin:.65rem 0}
+.kart-audio-panel input[type=range]{min-width:0;width:100%;accent-color:#ff845a}
+.kart-audio-panel output{text-align:right;font-variant-numeric:tabular-nums}
+.kart-audio-panel .kart-audio-captions{display:flex;gap:.5rem}
+.kart-audio-panel button{display:block;margin:.7rem 0 0 auto;padding:.4rem 1rem;border-radius:.4rem;background:#ff845a;color:#172326;font:inherit;border:none;cursor:pointer}
+.kart-audio-caption{position:absolute;left:4%;bottom:18%;max-width:76%;z-index:39;background:#132428ed;color:white;padding:.28rem .62rem;border-radius:.3rem;pointer-events:none;font:600 clamp(12px,1.4vw,20px)/1.45 system-ui,sans-serif}
+.kart-audio-caption[hidden]{display:none}
+.kart-audio-panel a{font-size:.85rem;color:#9cd8d0}

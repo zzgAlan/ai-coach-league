@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "teamId": "standard",
+  "displayName": "蓝隼陪练队",
+  "driverName": "蓝隼",
+  "number": 21,
+  "primaryColor": "#268ac4",
+  "greeting": "发车见！",
+  "gesture": "wave",
+  "coachModel": "baseline",
+  "coachVersion": "0.1",
+  "artManifest": null
+}
