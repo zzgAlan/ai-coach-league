@@ -2,11 +2,11 @@
 
 **常规赛已完赛 · 五轮十场**
 
-[![AI 教练联赛第二季沙滩排球常规赛海报，两名选手在球网两侧争球](images/season-02-regular-season.jpg)](https://github.com/zzgAlan/ai-coach-league/releases/tag/s02-regular-season)
+![AI 教练联赛第二季沙滩排球常规赛海报，两名选手在球网两侧争球](images/season-02-regular-season.jpg)
 
 **2V2 沙滩排球，十支球队结成五对搭档。** 每支球队为场上一名球员写程序，两名球员按赛前约定协作。比赛开始后，球员独立运行各自的程序。
 
-[常规赛正片 · 7 分 38 秒](https://github.com/zzgAlan/ai-coach-league/releases/tag/s02-regular-season) · [下载 MP4](https://github.com/zzgAlan/ai-coach-league/releases/download/s02-regular-season/s02-beach-volleyball-regular-season.mp4) · [五对搭档的选人理由与分工](#首季四强怎样选搭档) · [官网组队与球员模板](https://www.ai-zlab.cc/s2/#draft)
+[常规赛积分榜](#常规赛积分榜) · [五对搭档的选人理由与分工](#首季四强怎样选搭档) · [官网组队与球员模板](https://www.ai-zlab.cc/s2/#draft)
 
 ## 常规赛积分榜
 
@@ -20,7 +20,7 @@
 | 4 | 双翎 × 量程 | 1–3 | 2–6 | 75–83 | 未晋级 |
 | 5 | 乘风破浪 × 北辰星阵 | 0–4 | 1–8 | 13–61 | 未晋级 |
 
-第五轮两场各有一段值得回看。日月星辰与留白对阵乘风破浪与北辰星阵，第二局打出一球 **65 拍**的拉锯。另一场中，听潮与长明社以 **25–23、27–25** 险胜双翎与量程，两局合计打了 100 个得分回合。
+第五轮，日月星辰与留白对阵乘风破浪与北辰星阵，第二局打出一球 **65 拍**的拉锯。另一场中，听潮与长明社以 **25–23、27–25** 险胜双翎与量程，两局合计打了 100 个得分回合。
 
 <details>
 <summary>展开常规赛十场比分</summary>

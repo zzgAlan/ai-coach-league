@@ -18,7 +18,7 @@ AI 教练联赛是一档独立制作的跨项目赛事。各队接入的参赛�
 
 [![第二赛季沙滩排球常规赛海报，两名选手在球网两侧争球](seasons/02-beach-volleyball/images/season-02-regular-season.jpg)](seasons/02-beach-volleyball/)
 
-十支队伍结成五对搭档，各写一名球员的比赛程序。常规赛五轮十场打完，**纸上万物 × 天行健**四战全胜，直入决赛。**日月星辰 × 留白**和**听潮 × 长明社**争夺另一个决赛席位。[常规赛正片](https://github.com/zzgAlan/ai-coach-league/releases/tag/s02-regular-season) · [积分榜与季后赛对阵](seasons/02-beach-volleyball/#常规赛积分榜) · [五对搭档的选人理由与分工](seasons/02-beach-volleyball/#首季四强怎样选搭档)
+十支队伍结成五对搭档，各写一名球员的比赛程序。常规赛五轮十场打完，**纸上万物 × 天行健**四战全胜，直入决赛。**日月星辰 × 留白**和**听潮 × 长明社**争夺另一个决赛席位。[积分榜与季后赛对阵](seasons/02-beach-volleyball/#常规赛积分榜) · [五对搭档的选人理由与分工](seasons/02-beach-volleyball/#首季四强怎样选搭档)
 
 ## 联赛队伍
 

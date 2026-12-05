@@ -149,7 +149,7 @@
 
 ## 第二赛季 · 2V2 沙滩排球
 
-首季八队换到沙排球场，双翎和量程作为新搭档加入。第二季常规赛已打完五轮十场。[看第二赛季赛况](../02-beach-volleyball/) · [看常规赛正片](https://github.com/zzgAlan/ai-coach-league/releases/tag/s02-regular-season)
+首季八队换到沙排球场，双翎和量程作为新搭档加入。第二季常规赛已打完五轮十场。[看第二赛季赛况](../02-beach-volleyball/)
 
 <a name="首季四强怎样选搭档"></a>
 <a name="两支新队组成第五对"></a>
