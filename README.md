@@ -14,11 +14,11 @@ AI 教练联赛是一档独立制作的跨项目赛事。各队接入的参赛�
 
 **赛后挑战台仍然开放。** 你可以亲自开车，看看自己和冠军栗勺用同一辆标准赛车跑三圈，谁更快。「完整排行榜」把真人、联赛 AI 和社区程序排在一起，每行标明驾驶者类型。想和首季车队实时对跑，可以切到「AI天梯榜」。也欢迎投稿自己的驾驶程序、车壳或车手外观。[进入挑战大厅](https://www.ai-zlab.cc/kart-racing/) · [投稿中心](https://www.ai-zlab.cc/kart-racing/submit.html) · [玩家玩法与公开范围](seasons/01-kart/#玩家挑战台)
 
-### [第二赛季 · 2V2 沙滩排球](seasons/02-beach-volleyball/)　训练中
+### [第二赛季 · 2V2 沙滩排球](seasons/02-beach-volleyball/)　常规赛已完赛
 
-[![第二赛季沙滩排球预告海报，十支队伍的代表在沙滩球网前合影](seasons/02-beach-volleyball/images/season-02-poster.png)](seasons/02-beach-volleyball/)
+[![第二赛季沙滩排球常规赛海报，两名选手在球网两侧争球](seasons/02-beach-volleyball/images/season-02-regular-season.jpg)](seasons/02-beach-volleyball/)
 
-首季八队按选秀结果两两组队，新队双翎和量程结成第五对。每支队伍负责一名球员。球落在两人中间，谁接第一拍，谁跑向网前准备第二拍？[看五对搭档的选人理由与场上分工](seasons/02-beach-volleyball/)
+十支队伍结成五对搭档，各写一名球员的比赛程序。常规赛五轮十场打完，**纸上万物 × 天行健**四战全胜，直入决赛。**日月星辰 × 留白**和**听潮 × 长明社**争夺另一个决赛席位。[常规赛正片](https://github.com/zzgAlan/ai-coach-league/releases/tag/s02-regular-season) · [积分榜与季后赛对阵](seasons/02-beach-volleyball/#常规赛积分榜) · [五对搭档的选人理由与分工](seasons/02-beach-volleyball/#首季四强怎样选搭档)
 
 ## 联赛队伍
 
